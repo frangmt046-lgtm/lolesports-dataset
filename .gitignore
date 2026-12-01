@@ -1,0 +1,7 @@
+.venv/
+salida/
+base_real/
+reportes/
+*.parquet
+__pycache__/
+prueba_parquet/

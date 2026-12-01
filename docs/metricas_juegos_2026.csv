@@ -1,0 +1,5 @@
+modelo,accuracy,precision,recall,F1,log_loss,brier
+Baseline: siempre gana el azul,0.5577,0.5577,1.0,0.716,0.6877,0.2473
+Baseline: gana el de mayor Elo (fórmula),0.5692,0.6117,0.6227,0.6172,0.6897,0.247
+Modelo R (entrenado con datos reales),0.57,0.6056,0.6564,0.6299,0.6715,0.2394
+Modelo S (entrenado con 15M sintéticos),0.57,0.6124,0.6234,0.6178,0.6763,0.2417
